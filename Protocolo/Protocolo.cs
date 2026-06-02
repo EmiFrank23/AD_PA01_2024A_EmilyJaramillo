@@ -1,37 +1,93 @@
 ﻿// ************************************************************************
 // Practica 07
 // Emily Jaramillo
-// Fecha de realización: 01/06/2026
+// Fecha de realización: 02/06/2026
 // Fecha de entrega: 03/06/2026
 //
-//RESULTADOS:
-// * Se completó el curso introductorio de GitHub en Learn Microsoft,
-//   comprendiendo los conceptos básicos de repositorios, commits,
-//   ramas y control de versiones.
-// * Se clonó correctamente el repositorio proporcionado y se realizaron
-//   modificaciones en el código fuente utilizando Visual Studio.
-// * Se implementó la nueva clase Protocolo en el proyecto, trasladando
-//   los métodos HazOperacion y ResolverPedido para centralizar la lógica
-//   de comunicación entre cliente y servidor.
-// * Se corrigieron errores detectados en el proyecto y se documentó el
-//   código mediante comentarios siguiendo las convenciones de programación.
-// * Finalmente, los cambios fueron gestionados mediante GitHub y cargados
-//   exitosamente al repositorio remoto.
+// RESULTADOS
 //
-// CONCLUSIONES:
-// * GitHub es una herramienta fundamental para el control de versiones,
-//   ya que permite administrar cambios en el código fuente de manera
-//   organizada y segura.
-// * La integración de GitHub con Visual Studio facilita el trabajo de
-//   desarrollo, permitiendo realizar seguimiento de modificaciones,
-//   sincronización de proyectos y respaldo del código.
+// Se completó satisfactoriamente el curso introductorio de GitHub en
+// Learn Microsoft, adquiriendo conocimientos sobre los conceptos
+// fundamentales del control de versiones, tales como repositorios,
+// commits, ramas, sincronización y colaboración en proyectos de software.
 //
-// RECOMENDACIONES:
-// * Mantener una adecuada documentación y comentarios en el código para
-//   facilitar su comprensión, mantenimiento y futuras modificaciones.
-// * Realizar commits frecuentes y descriptivos en GitHub para llevar un
-//   control ordenado de los cambios realizados durante el desarrollo
-//   del proyecto.
+// Se clonó correctamente el repositorio proporcionado por el docente
+// utilizando Visual Studio, permitiendo trabajar sobre el proyecto
+// existente y comprender el proceso de obtención y administración de
+// código almacenado en un repositorio remoto.
+//
+// Se realizaron modificaciones en la estructura del proyecto mediante
+// la creación de la clase Protocolo, centralizando en ella la lógica
+// de comunicación entre el cliente y el servidor. Además, se trasladaron
+// los métodos HazOperacion y ResolverPedido, cumpliendo con los
+// requerimientos establecidos para la práctica.
+//
+// Se efectuó la revisión, corrección y documentación del código fuente,
+// incorporando comentarios descriptivos y aplicando convenciones de
+// programación que mejoran la legibilidad, organización y mantenimiento
+// del proyecto.
+//
+// Se verificó el funcionamiento correcto de la aplicación cliente-servidor
+// después de las modificaciones realizadas, comprobando la autenticación
+// de usuarios, la validación de placas, el cálculo de restricciones
+// vehiculares y el conteo de solicitudes efectuadas por los clientes.
+//
+// Finalmente, los cambios desarrollados fueron gestionados mediante
+// GitHub y publicados exitosamente en un repositorio remoto propio.
+//
+// CONCLUSIONES
+//
+// La utilización de GitHub permitió adquirir conocimientos prácticos
+// sobre el control de versiones, comprendiendo la importancia de
+// registrar, organizar y respaldar los cambios realizados en un
+// proyecto de software. Esto facilita el trabajo ordenado durante el
+// desarrollo y reduce el riesgo de pérdida de información.
+//
+// La modificación del proyecto mediante la creación de la clase
+// Protocolo permitió mejorar la estructura y organización del código,
+// ya que las funciones relacionadas con la comunicación entre cliente
+// y servidor fueron centralizadas en una sola clase. Esto contribuye
+// a una mejor mantenibilidad, reutilización y escalabilidad de la
+// aplicación.
+//
+// La integración de GitHub con Visual Studio demostró ser una
+// herramienta eficiente para la gestión de proyectos, permitiendo
+// realizar commits, sincronizar cambios con repositorios remotos y
+// mantener un historial detallado de las modificaciones efectuadas
+// durante el desarrollo de la práctica.
+//
+// RECOMENDACIONES
+//
+// Mantener una adecuada documentación del código mediante comentarios
+// claros y descriptivos, siguiendo las convenciones de programación
+// establecidas, con el fin de facilitar la comprensión, el mantenimiento
+// y futuras modificaciones del proyecto.
+//
+// Realizar commits frecuentes y utilizar mensajes descriptivos en cada
+// uno de ellos, de manera que sea posible identificar fácilmente los
+// cambios realizados y mantener un historial de versiones organizado
+// y comprensible.
+//
+// Antes de sincronizar los cambios con el repositorio remoto, se
+// recomienda ejecutar pruebas de funcionamiento tanto en el cliente
+// como en el servidor para verificar que las modificaciones
+// implementadas no introduzcan errores y que el sistema continúe
+// operando correctamente.
+//
+// BIBLIOGRAFÍA
+//
+// [1] Microsoft. (s. f.). Introduction to GitHub. Microsoft Learn.
+//     Recuperado el 2 de junio de 2026, de
+//     https://learn.microsoft.com/en-us/training/modules/introduction-to-github/
+//
+// [2] Microsoft. (s. f.). Clonar un repositorio de Git en Visual Studio.
+//     Microsoft Learn. Recuperado el 2 de junio de 2026, de
+//     https://learn.microsoft.com/es-es/visualstudio/version-control/
+//     git-clone-repository?view=vs-2022
+//
+// [3] Mejía, D. (s. f.). AD_PA01_2024A [Repositorio de código fuente].
+//     GitHub. Recuperado el 2 de junio de 2026, de
+//     https://github.com/rk2k33/AD_PA01_2024A
 // ************************************************************************
 using System;
 using System.Collections.Generic;
